@@ -1,0 +1,20 @@
+pluginManagement {
+    repositories {
+        //mavenLocal()
+        //maven { url = '...' }
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'PruebaTecnicaTenpo'
+
+include ':app-service'
+include ':model'
+include ':usecase'
+include ':entry-points'
+include ':helpers'
+project(':app-service').projectDir = file('./applications/app-service')
+project(':model').projectDir = file('./domain/model')
+project(':usecase').projectDir = file('./domain/usecase')
+project(':entry-points').projectDir = file('./infrastructure/entry-points')
+project(':helpers').projectDir = file('./infrastructure/helpers')
